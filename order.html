@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلب خدمة - Abdallah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+
+    <div class="container">
+        <h1 class="page-title">طلب خدمة</h1>
+
+        <div class="order-box">
+            <p class="selected-service" id="serviceName">الخدمة: ...</p>
+
+            <form id="orderForm">
+                <div class="input-group">
+                    <label>رقم الهاتف:</label>
+                    <input type="tel" id="phone" placeholder="01XXXXXXXXX" required>
+                </div>
+
+                <div class="input-group">
+                    <label>ملاحظات (اختياري):</label>
+                    <textarea id="notes" placeholder="اكتب تفاصيل الطلب..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">إرسال الطلب</button>
+            </form>
+
+            <div class="divider">أو</div>
+
+            <a href="https://t.me/boda1x" target="_blank" class="telegram-btn">
+                &#128241; تواصل عبر تلجرام
+            </a>
+        </div>
+
+        <a href="services.html" class="back-btn">&#8592; رجوع للخدمات</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
